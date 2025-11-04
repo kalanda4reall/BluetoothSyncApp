@@ -1,0 +1,48 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Input for 5-letter session code -->
+    <EditText
+        android:id="@+id/uuidInput"
+        android:hint="Enter 5-letter session code"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:maxLength="5"
+        android:textAlignment="center"
+        android:inputType="textCapCharacters"
+        android:textSize="18sp" />
+
+    <!-- Connection status text -->
+    <TextView
+        android:id="@+id/statusText"
+        android:text="Not connected."
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        />
+
+    <!-- Connect button -->
+    <Button
+        android:id="@+id/btnConnect"
+        android:layout_width="206dp"
+        android:layout_height="92dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/rounded_button"
+        android:text="Connect" />
+
+    <!-- Leave session button -->
+    <Button
+        android:id="@+id/btnLeave"
+        android:layout_width="206dp"
+        android:layout_height="92dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/rounded_button"
+        android:text="Leave Session" />
+
+</LinearLayout>

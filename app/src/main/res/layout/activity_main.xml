@@ -1,0 +1,73 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:gravity="center"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/MainPageLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="63dp"
+            android:fontFamily="sans-serif"
+            android:text="MAIN MENU"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+            android:textColor="#673AB7"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/MainPageLogo2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif"
+            android:text=" LETS "
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+            android:textColor="#673AB7"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/MainPageLogo3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif"
+            android:text="DO THIS"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+            android:textColor="#673AB7"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/btnHost"
+        android:layout_width="206dp"
+        android:layout_height="92dp"
+        android:text="Host Session"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:background="@drawable/rounded_button"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnJoin"
+        android:layout_width="206dp"
+        android:layout_height="92dp"
+        android:layout_marginTop="60dp"
+        android:textColor="#FFFFFF"
+        android:text="Join Session"
+        android:textSize="24sp"
+        android:background="@drawable/rounded_button"
+        android:textStyle="bold" />
+
+
+</LinearLayout>
